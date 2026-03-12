@@ -1,0 +1,51 @@
+.hero {
+    & h1 {
+        margin-top: 60px;
+        max-width: 650px;
+        padding-bottom: 20px;
+    }
+
+    & p {
+        max-width: 550px;
+        color: $color-grey;
+        font-weight: 300;
+        letter-spacing: 0.2px;
+        padding-bottom: 30px;
+    }
+
+    & .hero__links {
+        padding-bottom: 140px;
+        display: flex;
+        align-items: center;
+    }
+
+    & a {
+       @include reset-link ();
+       color: white;
+        font-size: 16px;
+        &:hover {
+            color: $color-grey;
+        }
+        
+        &.start {
+        background-color: $color-pink;
+        font-weight: 300;
+        padding: 16px 68px;
+        border-radius: 16px 16px 16px 0px;
+        }
+
+        &.learn {
+        display: flex;
+        align-items: center;
+        margin-left: 30px;
+        text-decoration: underline;
+        font-weight: 400;
+        margin-right: 10px;
+            & img{
+                margin-left: 10px;
+            }
+       }
+
+    }
+
+}

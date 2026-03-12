@@ -1,0 +1,36 @@
+header {
+    padding-top: 37px;
+    padding-bottom: 37px;
+    display: flex;
+    justify-content: space-between;
+
+    & section {
+        & img{
+            padding-right: 30px;
+        }
+    }
+
+    & ul {
+        display: flex;
+        gap: 48px;
+        @include reset-list ();
+        & a {
+            @include reset-link ();
+            font-size: 16px;
+            &:hover {
+            color: white;
+            position: relative; 
+                &::after{
+                    content: "";
+                    position: absolute;
+                    bottom: -10px;
+                    transform: translateX(-50px);
+                    width: 30px; 
+                    height: 4px;
+                    background-color: $color-pink;
+                    border-radius: 2px;
+                }
+            }
+        }
+    }
+}
